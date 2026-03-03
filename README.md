@@ -1,3 +1,2 @@
-# ml_with_scikit_learn
-# ml_with_scikit_learn
-# ml_with_scikit-learn
+# Machine Learning Algorithm Implementations
+### Based on the "Machine Learning with Python" course by Şadi Evren Şeker
